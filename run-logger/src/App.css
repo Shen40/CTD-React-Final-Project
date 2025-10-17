@@ -1,0 +1,20 @@
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 48px;
+    
+}
+
+label{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+button{
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 10px;
+}
+
+
+body{
+    background-color: antiquewhite;
+}
