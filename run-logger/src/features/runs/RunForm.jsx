@@ -24,7 +24,7 @@ const PacePreview = styled.p`
   color: #2563eb;
 `;
 
-export default function RunForm({ onAddRun }) {
+export default function RunForm({ onAddRun, unit}) {
   const [form, setForm] = useState({ date: "", distance: "", time: "", notes: "" });
 
   function handleChange(e) {
@@ -48,13 +48,13 @@ export default function RunForm({ onAddRun }) {
       <label>Date:</label>
       <input type="date" name="date" value={form.date} onChange={handleChange} />
 
-      <label>Distance (mi):</label>
+      <label>Distance ({unit}):</label>
       <input type="number" name="distance" value={form.distance} onChange={handleChange} />
 
       <label>Time (min):</label>
       <input type="number" name="time" value={form.time} onChange={handleChange} />
 
-      <PacePreview>Pace: {pace}</PacePreview>
+      <PacePreview>Pace: {pace} {unit}</PacePreview>
 
       <label>Notes:</label>
       <input type="text" name="notes" value={form.notes} onChange={handleChange} />
