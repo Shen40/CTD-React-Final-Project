@@ -9,6 +9,6 @@ export function calculatePace(distance, timeMinutes) {
   
   const secondsStr = seconds < 10 ? `0${seconds}` : seconds;
 
-  return `${minutes}:${secondsStr} /mi`;
+  return `${minutes}:${secondsStr}`;
 }
 

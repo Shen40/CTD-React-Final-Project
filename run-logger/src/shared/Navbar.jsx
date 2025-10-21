@@ -4,6 +4,7 @@ import logo from "../assets/logo.png"
 
 //styled components
 const StyledNavLink = styled(NavLink)`
+  font-size: 24px;
  text-decoration: none;   
   color: black;
   font-weight: bold;
